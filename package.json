@@ -28,7 +28,7 @@
     "p-queue": "^10.0.0",
     "postcss": "^8.5.33",
     "prettier": "^3.10.1",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
   }
 }
