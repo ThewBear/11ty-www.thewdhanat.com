@@ -27,7 +27,7 @@
     "markdown-it-anchor": "^10.1.0",
     "p-queue": "^10.0.0",
     "postcss": "^8.5.33",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.5"
   }
